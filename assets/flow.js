@@ -3,6 +3,7 @@
    The global site language switcher does all the language switching. */
 const FLOW_COPY = {
   en: {
+    flTerms:"Terms of use",
     flStatus:"AVAILABLE NOW · ANDROID",
     flHeroTitle:'Less chaos.<br><span class="flow-gradient">More room to breathe.</span>',
     flHeroDesc:'Your tasks, plans and everyday routines in one calm space. Organize what matters, find your rhythm and get on with living.',
@@ -31,6 +32,7 @@ const FLOW_COPY = {
     flFinalButton:"Get it on Google Play",flFinalNote:"Free to install. Optional Premium subscription. Availability may vary by region."
   },
   ru: {
+    flTerms:"Условия использования",
     flStatus:"УЖЕ ДОСТУПНО · ANDROID",
     flHeroTitle:'Меньше хаоса.<br><span class="flow-gradient">Больше спокойствия.</span>',
     flHeroDesc:'Задачи, планы и ежедневные дела — в одном уютном пространстве. Разберитесь с важным, найдите свой ритм и освободите время для жизни.',
@@ -59,6 +61,7 @@ const FLOW_COPY = {
     flFinalButton:"Скачать в Google Play",flFinalNote:"Бесплатная установка. Дополнительная подписка Premium. Доступность может зависеть от региона."
   },
   uk: {
+    flTerms:"Умови використання",
     flStatus:"УЖЕ ДОСТУПНО · ANDROID",
     flHeroTitle:'Менше хаосу.<br><span class="flow-gradient">Більше спокою.</span>',
     flHeroDesc:'Завдання, плани та щоденні справи — в одному затишному просторі. Впорядкуйте важливе, знайдіть власний ритм і звільніть час для життя.',
@@ -87,6 +90,7 @@ const FLOW_COPY = {
     flFinalButton:"Завантажити в Google Play",flFinalNote:"Безкоштовне встановлення. Додаткова підписка Premium. Доступність може залежати від регіону."
   },
   de: {
+    flTerms:"Nutzungsbedingungen",
     flStatus:"JETZT VERFÜGBAR · ANDROID",
     flHeroTitle:'Weniger Chaos.<br><span class="flow-gradient">Mehr Raum zum Durchatmen.</span>',
     flHeroDesc:'Aufgaben, Pläne und tägliche Routinen an einem ruhigen Ort. Behalte das Wichtige im Blick, finde deinen Rhythmus und genieße den Alltag.',
